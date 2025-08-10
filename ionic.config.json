@@ -1,0 +1,7 @@
+{
+  "name": "pwa-shreyas-dhuliya",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
